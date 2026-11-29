@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:26:21Z",
+ "updated": "2026-11-29T07:17:52Z",
  "routes": {
   "YUL-PEK": {
    "days": 26,
@@ -12,7 +12,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：4月 1873, 5月 1894, 3月 1909, 8月 2188, 6月 2336 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1873, 5月 1894, 3月 1909, 8月 2188, 6月 2336, 7月 2376 CAD"
      },
      {
       "c": "good",
@@ -20,15 +20,15 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周五出发平均比当月均价低 2.2%，周六出发最贵（高 4.1%）。"
+      "t": "出发星期：周五出发平均比当月均价低 3.1%，周六出发最贵（高 5.7%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 2.6%）。"
+      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 3.1%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-22）：3月 +0.8%, 4月 +0.6%, 5月 +0.8%, 6月 +4.2%, 8月 +10.5%"
+      "t": "近一周变化（对比 2026-11-22）：3月 +0.8%, 4月 +0.6%, 5月 +0.8%, 6月 +4.2%, 7月 +4.0%, 8月 +10.5%"
      },
      {
       "c": "good",
@@ -51,6 +51,10 @@
       "t": "6月：高于已观察低点 6% 且一周涨 4%，上涨中，不想再涨可尽早决定。"
      },
      {
+      "c": "wait",
+      "t": "7月：高于已观察低点 5% 且一周涨 4%，上涨中，不想再涨可尽早决定。"
+     },
+     {
       "c": "info",
       "t": "“星期几买票最划算”需要至少 28 天数据（目前 26 天）。"
      },
@@ -66,7 +70,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Apr 1873, May 1894, Mar 1909, Aug 2188, Jun 2336 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1873, May 1894, Mar 1909, Aug 2188, Jun 2336, Jul 2376 CAD"
      },
      {
       "c": "good",
@@ -74,15 +78,15 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Fri is on average 2.2% below the monthly average; Sat is the most expensive (4.1% above)."
+      "t": "Departure weekday: leaving on Fri is on average 3.1% below the monthly average; Sat is the most expensive (5.7% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (2.6% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (3.1% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-22): Mar +0.8%, Apr +0.6%, May +0.8%, Jun +4.2%, Aug +10.5%"
+      "t": "Change over the past week (vs 2026-11-22): Mar +0.8%, Apr +0.6%, May +0.8%, Jun +4.2%, Jul +4.0%, Aug +10.5%"
      },
      {
       "c": "good",
@@ -105,6 +109,10 @@
       "t": "Jun: 6% above the lowest seen and up 4% this week — rising; decide soon if you don't want to pay more."
      },
      {
+      "c": "wait",
+      "t": "Jul: 5% above the lowest seen and up 4% this week — rising; decide soon if you don't want to pay more."
+     },
+     {
       "c": "info",
       "t": "“Best weekday to buy” needs at least 28 days of data (currently 26)."
      },
@@ -120,7 +128,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1873, mai 1894, mars 1909, août 2188, juin 2336 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1873, mai 1894, mars 1909, août 2188, juin 2336, juil. 2376 CAD"
      },
      {
       "c": "good",
@@ -128,15 +136,15 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le ven. coûte en moyenne 2.2 % de moins que la moyenne du mois ; le sam. est le plus cher (4.1 % au-dessus)."
+      "t": "Jour de départ : partir le ven. coûte en moyenne 3.1 % de moins que la moyenne du mois ; le sam. est le plus cher (5.7 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (2.6 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (3.1 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-22) : mars +0.8%, avr. +0.6%, mai +0.8%, juin +4.2%, août +10.5%"
+      "t": "Évolution sur la semaine (vs 2026-11-22) : mars +0.8%, avr. +0.6%, mai +0.8%, juin +4.2%, juil. +4.0%, août +10.5%"
      },
      {
       "c": "good",
@@ -157,6 +165,10 @@
      {
       "c": "wait",
       "t": "juin : 6 % au-dessus du minimum observé et +4 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+     },
+     {
+      "c": "wait",
+      "t": "juil. : 5 % au-dessus du minimum observé et +4 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
      },
      {
       "c": "info",
