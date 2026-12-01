@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:46:24Z",
+ "updated": "2026-12-01T22:44:29Z",
  "routes": {
   "YUL-PEK": {
    "days": 28,
@@ -360,11 +360,11 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 3486, 6月 4095, 7月 4150 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 3454, 6月 4095, 7月 4112 CAD"
      },
      {
       "c": "good",
-      "t": "当前最便宜的组合：08-14 出发 / 09-12 返程 3082 CAD; 08-10 出发 / 09-10 返程 3277 CAD; 08-03 出发 / 08-31 返程 3596 CAD"
+      "t": "当前最便宜的组合：08-14 出发 / 09-12 返程 3082 CAD; 08-10 出发 / 09-10 返程 3277 CAD; 08-07 出发 / 09-07 返程 3402 CAD"
      },
      {
       "c": "info",
@@ -372,11 +372,11 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-24）：6月 -2.5%, 7月 +10.2%, 8月 +3.4%"
+      "t": "近一周变化（对比 2026-11-24）：6月 -2.5%, 7月 +9.2%, 8月 +2.4%"
      },
      {
       "c": "wait",
-      "t": "8月：高于已观察低点 19% 且一周涨 3%，上涨中，不想再涨可尽早决定。"
+      "t": "8月：高于观察期均价，高于最低点 18%，建议观望。"
      },
      {
       "c": "wait",
@@ -384,7 +384,7 @@
      },
      {
       "c": "wait",
-      "t": "7月：高于已观察低点 32% 且一周涨 10%，上涨中，不想再涨可尽早决定。"
+      "t": "7月：高于已观察低点 31% 且一周涨 9%，上涨中，不想再涨可尽早决定。"
      }
     ],
     "en": [
@@ -394,11 +394,11 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 3486, Jun 4095, Jul 4150 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 3454, Jun 4095, Jul 4112 CAD"
      },
      {
       "c": "good",
-      "t": "Cheapest combinations now: depart 08-14 / return 09-12 3082 CAD; depart 08-10 / return 09-10 3277 CAD; depart 08-03 / return 08-31 3596 CAD"
+      "t": "Cheapest combinations now: depart 08-14 / return 09-12 3082 CAD; depart 08-10 / return 09-10 3277 CAD; depart 08-07 / return 09-07 3402 CAD"
      },
      {
       "c": "info",
@@ -406,11 +406,11 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-24): Jun -2.5%, Jul +10.2%, Aug +3.4%"
+      "t": "Change over the past week (vs 2026-11-24): Jun -2.5%, Jul +9.2%, Aug +2.4%"
      },
      {
       "c": "wait",
-      "t": "Aug: 19% above the lowest seen and up 3% this week — rising; decide soon if you don't want to pay more."
+      "t": "Aug: above the observed average, 18% above the lowest — suggest waiting."
      },
      {
       "c": "wait",
@@ -418,7 +418,7 @@
      },
      {
       "c": "wait",
-      "t": "Jul: 32% above the lowest seen and up 10% this week — rising; decide soon if you don't want to pay more."
+      "t": "Jul: 31% above the lowest seen and up 9% this week — rising; decide soon if you don't want to pay more."
      }
     ],
     "fr": [
@@ -428,11 +428,11 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 3486, juin 4095, juil. 4150 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 3454, juin 4095, juil. 4112 CAD"
      },
      {
       "c": "good",
-      "t": "Combinaisons les moins chères : départ 08-14 / retour 09-12 3082 CAD; départ 08-10 / retour 09-10 3277 CAD; départ 08-03 / retour 08-31 3596 CAD"
+      "t": "Combinaisons les moins chères : départ 08-14 / retour 09-12 3082 CAD; départ 08-10 / retour 09-10 3277 CAD; départ 08-07 / retour 09-07 3402 CAD"
      },
      {
       "c": "info",
@@ -440,11 +440,11 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-24) : juin -2.5%, juil. +10.2%, août +3.4%"
+      "t": "Évolution sur la semaine (vs 2026-11-24) : juin -2.5%, juil. +9.2%, août +2.4%"
      },
      {
       "c": "wait",
-      "t": "août : 19 % au-dessus du minimum observé et +3 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "août : au-dessus de la moyenne observée, 18 % au-dessus du minimum — mieux vaut attendre."
      },
      {
       "c": "wait",
@@ -452,7 +452,7 @@
      },
      {
       "c": "wait",
-      "t": "juil. : 32 % au-dessus du minimum observé et +10 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "juil. : 31 % au-dessus du minimum observé et +9 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
      }
     ]
    }
