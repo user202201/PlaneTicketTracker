@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:07:40Z",
+ "updated": "2026-12-01T20:57:50Z",
  "routes": {
   "YUL-PEK": {
    "days": 28,
@@ -360,7 +360,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 3486, 7月 4150, 6月 4176 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 3486, 6月 4095, 7月 4150 CAD"
      },
      {
       "c": "good",
@@ -372,7 +372,7 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-24）：6月 -0.6%, 7月 +10.2%, 8月 +3.4%"
+      "t": "近一周变化（对比 2026-11-24）：6月 -2.5%, 7月 +10.2%, 8月 +3.4%"
      },
      {
       "c": "wait",
@@ -380,11 +380,11 @@
      },
      {
       "c": "wait",
-      "t": "7月：高于已观察低点 32% 且一周涨 10%，上涨中，不想再涨可尽早决定。"
+      "t": "6月：高于观察期均价，高于最低点 9%，建议观望。"
      },
      {
       "c": "wait",
-      "t": "6月：高于观察期均价，高于最低点 11%，建议观望。"
+      "t": "7月：高于已观察低点 32% 且一周涨 10%，上涨中，不想再涨可尽早决定。"
      }
     ],
     "en": [
@@ -394,7 +394,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 3486, Jul 4150, Jun 4176 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 3486, Jun 4095, Jul 4150 CAD"
      },
      {
       "c": "good",
@@ -406,7 +406,7 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-24): Jun -0.6%, Jul +10.2%, Aug +3.4%"
+      "t": "Change over the past week (vs 2026-11-24): Jun -2.5%, Jul +10.2%, Aug +3.4%"
      },
      {
       "c": "wait",
@@ -414,11 +414,11 @@
      },
      {
       "c": "wait",
-      "t": "Jul: 32% above the lowest seen and up 10% this week — rising; decide soon if you don't want to pay more."
+      "t": "Jun: above the observed average, 9% above the lowest — suggest waiting."
      },
      {
       "c": "wait",
-      "t": "Jun: above the observed average, 11% above the lowest — suggest waiting."
+      "t": "Jul: 32% above the lowest seen and up 10% this week — rising; decide soon if you don't want to pay more."
      }
     ],
     "fr": [
@@ -428,7 +428,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 3486, juil. 4150, juin 4176 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 3486, juin 4095, juil. 4150 CAD"
      },
      {
       "c": "good",
@@ -440,7 +440,7 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-24) : juin -0.6%, juil. +10.2%, août +3.4%"
+      "t": "Évolution sur la semaine (vs 2026-11-24) : juin -2.5%, juil. +10.2%, août +3.4%"
      },
      {
       "c": "wait",
@@ -448,11 +448,11 @@
      },
      {
       "c": "wait",
-      "t": "juil. : 32 % au-dessus du minimum observé et +10 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "juin : au-dessus de la moyenne observée, 9 % au-dessus du minimum — mieux vaut attendre."
      },
      {
       "c": "wait",
-      "t": "juin : au-dessus de la moyenne observée, 11 % au-dessus du minimum — mieux vaut attendre."
+      "t": "juil. : 32 % au-dessus du minimum observé et +10 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
      }
     ]
    }
