@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:48:10Z",
+ "updated": "2026-12-04T04:38:32Z",
  "routes": {
   "YUL-PEK": {
    "days": 31,
@@ -192,7 +192,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：3月 1625, 8月 1796, 5月 1897, 10月 2005, 7月 2110, 6月 2129 CAD"
+      "t": "各月当前平均最低价（低→高）：3月 1625, 4月 1683, 8月 1796, 5月 1897, 10月 2005, 7月 2110, 6月 2129 CAD"
      },
      {
       "c": "good",
@@ -200,19 +200,23 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周二出发平均比当月均价低 2.9%，周五出发最贵（高 3.6%）。"
+      "t": "出发星期：周二出发平均比当月均价低 2.4%，周五出发最贵（高 2.8%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 28 天平均最便宜（比同一出发日的最低价高 3.8%）。"
+      "t": "停留天数：在 28–32 天中，停留 28 天平均最便宜（比同一出发日的最低价高 3.5%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-27）：3月 -2.8%, 5月 -5.4%, 6月 -1.0%, 7月 -5.1%, 8月 -0.8%"
+      "t": "近一周变化（对比 2026-11-27）：3月 -2.8%, 4月 -10.9%, 5月 -5.4%, 6月 -1.0%, 7月 -5.1%, 8月 -0.8%"
      },
      {
       "c": "good",
       "t": "3月：接近已观察到的最低价，价格合适可考虑入手。"
+     },
+     {
+      "c": "good",
+      "t": "4月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "wait",
@@ -246,7 +250,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Mar 1625, Aug 1796, May 1897, Oct 2005, Jul 2110, Jun 2129 CAD"
+      "t": "Current average lowest price by month (low→high): Mar 1625, Apr 1683, Aug 1796, May 1897, Oct 2005, Jul 2110, Jun 2129 CAD"
      },
      {
       "c": "good",
@@ -254,19 +258,23 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Tue is on average 2.9% below the monthly average; Fri is the most expensive (3.6% above)."
+      "t": "Departure weekday: leaving on Tue is on average 2.4% below the monthly average; Fri is the most expensive (2.8% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 28 days is cheapest on average (3.8% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 28 days is cheapest on average (3.5% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-27): Mar -2.8%, May -5.4%, Jun -1.0%, Jul -5.1%, Aug -0.8%"
+      "t": "Change over the past week (vs 2026-11-27): Mar -2.8%, Apr -10.9%, May -5.4%, Jun -1.0%, Jul -5.1%, Aug -0.8%"
      },
      {
       "c": "good",
       "t": "Mar: close to the lowest price seen so far — a reasonable time to buy."
+     },
+     {
+      "c": "good",
+      "t": "Apr: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "wait",
@@ -300,7 +308,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : mars 1625, août 1796, mai 1897, oct. 2005, juil. 2110, juin 2129 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : mars 1625, avr. 1683, août 1796, mai 1897, oct. 2005, juil. 2110, juin 2129 CAD"
      },
      {
       "c": "good",
@@ -308,19 +316,23 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le mar. coûte en moyenne 2.9 % de moins que la moyenne du mois ; le ven. est le plus cher (3.6 % au-dessus)."
+      "t": "Jour de départ : partir le mar. coûte en moyenne 2.4 % de moins que la moyenne du mois ; le ven. est le plus cher (2.8 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 28 jours est le moins cher en moyenne (3.8 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 28 jours est le moins cher en moyenne (3.5 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-27) : mars -2.8%, mai -5.4%, juin -1.0%, juil. -5.1%, août -0.8%"
+      "t": "Évolution sur la semaine (vs 2026-11-27) : mars -2.8%, avr. -10.9%, mai -5.4%, juin -1.0%, juil. -5.1%, août -0.8%"
      },
      {
       "c": "good",
       "t": "mars : proche du prix le plus bas observé — bon moment pour acheter."
+     },
+     {
+      "c": "good",
+      "t": "avr. : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "wait",
