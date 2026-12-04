@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:52:25Z",
+ "updated": "2026-12-04T23:50:27Z",
  "routes": {
   "YUL-PEK": {
    "days": 31,
@@ -384,7 +384,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 2336, 6月 3362, 7月 3556 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 2336, 7月 3322, 6月 3362 CAD"
      },
      {
       "c": "good",
@@ -392,11 +392,11 @@
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 0.0%）。"
+      "t": "停留天数：在 28–32 天中，停留 30 天平均最便宜（比同一出发日的最低价高 1.9%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-27）：6月 -17.1%, 7月 -4.4%, 8月 -33.5%"
+      "t": "近一周变化（对比 2026-11-27）：6月 -17.1%, 7月 -10.7%, 8月 -33.5%"
      },
      {
       "c": "good",
@@ -404,11 +404,11 @@
      },
      {
       "c": "good",
-      "t": "6月：接近已观察到的最低价，价格合适可考虑入手。"
+      "t": "7月：低于观察期均价，高于最低点 6%，可继续观察。"
      },
      {
       "c": "good",
-      "t": "7月：低于观察期均价，高于最低点 13%，可继续观察。"
+      "t": "6月：接近已观察到的最低价，价格合适可考虑入手。"
      }
     ],
     "en": [
@@ -418,7 +418,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 2336, Jun 3362, Jul 3556 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 2336, Jul 3322, Jun 3362 CAD"
      },
      {
       "c": "good",
@@ -426,11 +426,11 @@
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (0.0% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 30 days is cheapest on average (1.9% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-27): Jun -17.1%, Jul -4.4%, Aug -33.5%"
+      "t": "Change over the past week (vs 2026-11-27): Jun -17.1%, Jul -10.7%, Aug -33.5%"
      },
      {
       "c": "good",
@@ -438,11 +438,11 @@
      },
      {
       "c": "good",
-      "t": "Jun: close to the lowest price seen so far — a reasonable time to buy."
+      "t": "Jul: below the average over the observed period, 6% above the lowest — keep watching."
      },
      {
       "c": "good",
-      "t": "Jul: below the average over the observed period, 13% above the lowest — keep watching."
+      "t": "Jun: close to the lowest price seen so far — a reasonable time to buy."
      }
     ],
     "fr": [
@@ -452,7 +452,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2336, juin 3362, juil. 3556 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2336, juil. 3322, juin 3362 CAD"
      },
      {
       "c": "good",
@@ -460,11 +460,11 @@
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (0.0 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 30 jours est le moins cher en moyenne (1.9 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-27) : juin -17.1%, juil. -4.4%, août -33.5%"
+      "t": "Évolution sur la semaine (vs 2026-11-27) : juin -17.1%, juil. -10.7%, août -33.5%"
      },
      {
       "c": "good",
@@ -472,11 +472,11 @@
      },
      {
       "c": "good",
-      "t": "juin : proche du prix le plus bas observé — bon moment pour acheter."
+      "t": "juil. : sous la moyenne observée, 6 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "good",
-      "t": "juil. : sous la moyenne observée, 13 % au-dessus du minimum — continuez à surveiller."
+      "t": "juin : proche du prix le plus bas observé — bon moment pour acheter."
      }
     ]
    }
