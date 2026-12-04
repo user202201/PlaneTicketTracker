@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:38:32Z",
+ "updated": "2026-12-04T05:31:45Z",
  "routes": {
   "YUL-PEK": {
    "days": 31,
@@ -12,7 +12,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：4月 1858, 3月 1888, 8月 1986, 10月 2050, 6月 2253, 7月 2316 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1858, 5月 1872, 3月 1888, 8月 1986, 10月 2050, 6月 2253, 7月 2316 CAD"
      },
      {
       "c": "good",
@@ -20,19 +20,23 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周五出发平均比当月均价低 2.9%，周六出发最贵（高 3.7%）。"
+      "t": "出发星期：周三出发平均比当月均价低 2.7%，周六出发最贵（高 2.0%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 2.4%）。"
+      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 2.3%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-27）：3月 -0.1%, 4月 -1.1%, 6月 -0.4%, 7月 -2.4%, 8月 -9.8%"
+      "t": "近一周变化（对比 2026-11-27）：3月 -0.1%, 4月 -1.1%, 5月 -2.4%, 6月 -0.4%, 7月 -2.4%, 8月 -9.8%"
      },
      {
       "c": "good",
       "t": "4月：接近已观察到的最低价，价格合适可考虑入手。"
+     },
+     {
+      "c": "good",
+      "t": "5月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "good",
@@ -70,7 +74,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Apr 1858, Mar 1888, Aug 1986, Oct 2050, Jun 2253, Jul 2316 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1858, May 1872, Mar 1888, Aug 1986, Oct 2050, Jun 2253, Jul 2316 CAD"
      },
      {
       "c": "good",
@@ -78,19 +82,23 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Fri is on average 2.9% below the monthly average; Sat is the most expensive (3.7% above)."
+      "t": "Departure weekday: leaving on Wed is on average 2.7% below the monthly average; Sat is the most expensive (2.0% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (2.4% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (2.3% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-27): Mar -0.1%, Apr -1.1%, Jun -0.4%, Jul -2.4%, Aug -9.8%"
+      "t": "Change over the past week (vs 2026-11-27): Mar -0.1%, Apr -1.1%, May -2.4%, Jun -0.4%, Jul -2.4%, Aug -9.8%"
      },
      {
       "c": "good",
       "t": "Apr: close to the lowest price seen so far — a reasonable time to buy."
+     },
+     {
+      "c": "good",
+      "t": "May: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "good",
@@ -128,7 +136,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1858, mars 1888, août 1986, oct. 2050, juin 2253, juil. 2316 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1858, mai 1872, mars 1888, août 1986, oct. 2050, juin 2253, juil. 2316 CAD"
      },
      {
       "c": "good",
@@ -136,19 +144,23 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le ven. coûte en moyenne 2.9 % de moins que la moyenne du mois ; le sam. est le plus cher (3.7 % au-dessus)."
+      "t": "Jour de départ : partir le mer. coûte en moyenne 2.7 % de moins que la moyenne du mois ; le sam. est le plus cher (2.0 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (2.4 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (2.3 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-27) : mars -0.1%, avr. -1.1%, juin -0.4%, juil. -2.4%, août -9.8%"
+      "t": "Évolution sur la semaine (vs 2026-11-27) : mars -0.1%, avr. -1.1%, mai -2.4%, juin -0.4%, juil. -2.4%, août -9.8%"
      },
      {
       "c": "good",
       "t": "avr. : proche du prix le plus bas observé — bon moment pour acheter."
+     },
+     {
+      "c": "good",
+      "t": "mai : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "good",
