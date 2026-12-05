@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
- "pending": 125,
- "updated": "2026-12-04T23:34:43Z",
- "ok": 1705,
- "requests": 27,
+ "date": "2026-12-05",
+ "pending": 186,
+ "updated": "2026-12-05T00:27:57Z",
+ "ok": 0,
+ "requests": 33,
  "stop": "throttled",
- "runs_today": 28,
- "zero_streak": 0
+ "runs_today": 1,
+ "zero_streak": 1
 }
