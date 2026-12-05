@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:36:25Z",
+ "updated": "2026-12-05T20:19:02Z",
  "routes": {
   "YUL-PEK": {
    "days": 32,
@@ -374,109 +374,109 @@
    }
   },
   "YUL-CGO": {
-   "days": 31,
-   "latest": "2026-12-04",
+   "days": 32,
+   "latest": "2026-12-05",
    "bullets": {
     "zh": [
      {
       "c": "info",
-      "t": "已收集 31 天的数据（最新：2026-12-04）。"
+      "t": "已收集 32 天的数据（最新：2026-12-05）。"
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 2336, 7月 3322, 6月 3362 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 2418, 7月 3490, 6月 3731 CAD"
      },
      {
       "c": "good",
-      "t": "当前最便宜的组合：08-09 出发 / 09-10 返程 2017 CAD; 08-10 出发 / 09-10 返程 2017 CAD; 08-07 出发 / 09-08 返程 2152 CAD"
+      "t": "当前最便宜的组合：08-12 出发 / 09-10 返程 2017 CAD; 08-07 出发 / 09-08 返程 2152 CAD; 08-10 出发 / 09-08 返程 2167 CAD"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 30 天平均最便宜（比同一出发日的最低价高 1.9%）。"
+      "t": "停留天数：在 28–32 天中，停留 30 天平均最便宜（比同一出发日的最低价高 0.0%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-27）：6月 -17.1%, 7月 -10.7%, 8月 -33.5%"
+      "t": "近一周变化（对比 2026-11-28）：6月 -15.1%, 7月 -4.6%, 8月 -29.5%"
      },
      {
       "c": "good",
-      "t": "8月：接近已观察到的最低价，价格合适可考虑入手。"
+      "t": "8月：低于观察期均价，高于最低点 4%，可继续观察。"
      },
      {
       "c": "good",
-      "t": "7月：低于观察期均价，高于最低点 6%，可继续观察。"
+      "t": "7月：低于观察期均价，高于最低点 11%，可继续观察。"
      },
      {
       "c": "good",
-      "t": "6月：接近已观察到的最低价，价格合适可考虑入手。"
+      "t": "6月：低于观察期均价，高于最低点 11%，可继续观察。"
      }
     ],
     "en": [
      {
       "c": "info",
-      "t": "Collected 31 days of data (latest: 2026-12-04)."
+      "t": "Collected 32 days of data (latest: 2026-12-05)."
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 2336, Jul 3322, Jun 3362 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 2418, Jul 3490, Jun 3731 CAD"
      },
      {
       "c": "good",
-      "t": "Cheapest combinations now: depart 08-09 / return 09-10 2017 CAD; depart 08-10 / return 09-10 2017 CAD; depart 08-07 / return 09-08 2152 CAD"
+      "t": "Cheapest combinations now: depart 08-12 / return 09-10 2017 CAD; depart 08-07 / return 09-08 2152 CAD; depart 08-10 / return 09-08 2167 CAD"
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 30 days is cheapest on average (1.9% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 30 days is cheapest on average (0.0% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-27): Jun -17.1%, Jul -10.7%, Aug -33.5%"
+      "t": "Change over the past week (vs 2026-11-28): Jun -15.1%, Jul -4.6%, Aug -29.5%"
      },
      {
       "c": "good",
-      "t": "Aug: close to the lowest price seen so far — a reasonable time to buy."
+      "t": "Aug: below the average over the observed period, 4% above the lowest — keep watching."
      },
      {
       "c": "good",
-      "t": "Jul: below the average over the observed period, 6% above the lowest — keep watching."
+      "t": "Jul: below the average over the observed period, 11% above the lowest — keep watching."
      },
      {
       "c": "good",
-      "t": "Jun: close to the lowest price seen so far — a reasonable time to buy."
+      "t": "Jun: below the average over the observed period, 11% above the lowest — keep watching."
      }
     ],
     "fr": [
      {
       "c": "info",
-      "t": "31 jours de données collectés (dernier : 2026-12-04)."
+      "t": "32 jours de données collectés (dernier : 2026-12-05)."
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2336, juil. 3322, juin 3362 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2418, juil. 3490, juin 3731 CAD"
      },
      {
       "c": "good",
-      "t": "Combinaisons les moins chères : départ 08-09 / retour 09-10 2017 CAD; départ 08-10 / retour 09-10 2017 CAD; départ 08-07 / retour 09-08 2152 CAD"
+      "t": "Combinaisons les moins chères : départ 08-12 / retour 09-10 2017 CAD; départ 08-07 / retour 09-08 2152 CAD; départ 08-10 / retour 09-08 2167 CAD"
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 30 jours est le moins cher en moyenne (1.9 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 30 jours est le moins cher en moyenne (0.0 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-27) : juin -17.1%, juil. -10.7%, août -33.5%"
+      "t": "Évolution sur la semaine (vs 2026-11-28) : juin -15.1%, juil. -4.6%, août -29.5%"
      },
      {
       "c": "good",
-      "t": "août : proche du prix le plus bas observé — bon moment pour acheter."
+      "t": "août : sous la moyenne observée, 4 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "good",
-      "t": "juil. : sous la moyenne observée, 6 % au-dessus du minimum — continuez à surveiller."
+      "t": "juil. : sous la moyenne observée, 11 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "good",
-      "t": "juin : proche du prix le plus bas observé — bon moment pour acheter."
+      "t": "juin : sous la moyenne observée, 11 % au-dessus du minimum — continuez à surveiller."
      }
     ]
    }
