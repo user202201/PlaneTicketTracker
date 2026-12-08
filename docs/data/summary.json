@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:10:52Z",
+ "updated": "2026-12-08T18:54:58Z",
  "routes": {
   "YUL-PEK": {
    "days": 35,
@@ -374,21 +374,21 @@
    }
   },
   "YUL-CGO": {
-   "days": 32,
-   "latest": "2026-12-05",
+   "days": 35,
+   "latest": "2026-12-08",
    "bullets": {
     "zh": [
      {
       "c": "info",
-      "t": "已收集 32 天的数据（最新：2026-12-05）。"
+      "t": "已收集 35 天的数据（最新：2026-12-08）。"
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 2349, 7月 3490, 6月 3583 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 2459, 7月 3387, 6月 3708 CAD"
      },
      {
       "c": "good",
-      "t": "当前最便宜的组合：08-12 出发 / 09-10 返程 2017 CAD; 08-07 出发 / 09-08 返程 2152 CAD; 08-09 出发 / 09-08 返程 2167 CAD"
+      "t": "当前最便宜的组合：08-12 出发 / 09-10 返程 2017 CAD; 08-10 出发 / 09-08 返程 2167 CAD; 08-14 出发 / 09-12 返程 2227 CAD"
      },
      {
       "c": "info",
@@ -396,33 +396,33 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-11-28）：6月 -18.4%, 7月 -4.6%, 8月 -31.5%"
+      "t": "近一周变化（对比 2026-12-01）：6月 -9.4%, 7月 -17.6%, 8月 -28.8%"
      },
      {
       "c": "good",
-      "t": "8月：接近已观察到的最低价，价格合适可考虑入手。"
+      "t": "8月：低于观察期均价，高于最低点 5%，可继续观察。"
      },
      {
       "c": "good",
-      "t": "7月：低于观察期均价，高于最低点 11%，可继续观察。"
+      "t": "7月：低于观察期均价，高于最低点 8%，可继续观察。"
      },
      {
       "c": "good",
-      "t": "6月：低于观察期均价，高于最低点 7%，可继续观察。"
+      "t": "6月：低于观察期均价，高于最低点 10%，可继续观察。"
      }
     ],
     "en": [
      {
       "c": "info",
-      "t": "Collected 32 days of data (latest: 2026-12-05)."
+      "t": "Collected 35 days of data (latest: 2026-12-08)."
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 2349, Jul 3490, Jun 3583 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 2459, Jul 3387, Jun 3708 CAD"
      },
      {
       "c": "good",
-      "t": "Cheapest combinations now: depart 08-12 / return 09-10 2017 CAD; depart 08-07 / return 09-08 2152 CAD; depart 08-09 / return 09-08 2167 CAD"
+      "t": "Cheapest combinations now: depart 08-12 / return 09-10 2017 CAD; depart 08-10 / return 09-08 2167 CAD; depart 08-14 / return 09-12 2227 CAD"
      },
      {
       "c": "info",
@@ -430,33 +430,33 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-11-28): Jun -18.4%, Jul -4.6%, Aug -31.5%"
+      "t": "Change over the past week (vs 2026-12-01): Jun -9.4%, Jul -17.6%, Aug -28.8%"
      },
      {
       "c": "good",
-      "t": "Aug: close to the lowest price seen so far — a reasonable time to buy."
+      "t": "Aug: below the average over the observed period, 5% above the lowest — keep watching."
      },
      {
       "c": "good",
-      "t": "Jul: below the average over the observed period, 11% above the lowest — keep watching."
+      "t": "Jul: below the average over the observed period, 8% above the lowest — keep watching."
      },
      {
       "c": "good",
-      "t": "Jun: below the average over the observed period, 7% above the lowest — keep watching."
+      "t": "Jun: below the average over the observed period, 10% above the lowest — keep watching."
      }
     ],
     "fr": [
      {
       "c": "info",
-      "t": "32 jours de données collectés (dernier : 2026-12-05)."
+      "t": "35 jours de données collectés (dernier : 2026-12-08)."
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2349, juil. 3490, juin 3583 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2459, juil. 3387, juin 3708 CAD"
      },
      {
       "c": "good",
-      "t": "Combinaisons les moins chères : départ 08-12 / retour 09-10 2017 CAD; départ 08-07 / retour 09-08 2152 CAD; départ 08-09 / retour 09-08 2167 CAD"
+      "t": "Combinaisons les moins chères : départ 08-12 / retour 09-10 2017 CAD; départ 08-10 / retour 09-08 2167 CAD; départ 08-14 / retour 09-12 2227 CAD"
      },
      {
       "c": "info",
@@ -464,19 +464,19 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-11-28) : juin -18.4%, juil. -4.6%, août -31.5%"
+      "t": "Évolution sur la semaine (vs 2026-12-01) : juin -9.4%, juil. -17.6%, août -28.8%"
      },
      {
       "c": "good",
-      "t": "août : proche du prix le plus bas observé — bon moment pour acheter."
+      "t": "août : sous la moyenne observée, 5 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "good",
-      "t": "juil. : sous la moyenne observée, 11 % au-dessus du minimum — continuez à surveiller."
+      "t": "juil. : sous la moyenne observée, 8 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "good",
-      "t": "juin : sous la moyenne observée, 7 % au-dessus du minimum — continuez à surveiller."
+      "t": "juin : sous la moyenne observée, 10 % au-dessus du minimum — continuez à surveiller."
      }
     ]
    }
