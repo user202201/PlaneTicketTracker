@@ -1,22 +1,16 @@
 {
- "updated": "2026-12-09T05:44:22Z",
- "ok": 1724,
- "failed": 13,
+ "updated": "2026-12-09T06:36:52Z",
+ "ok": 1732,
+ "failed": 0,
  "errors": [
-  "YUL-CGO 2027-04-15: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-15: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-18: no offers",
-  "YUL-CGO 2027-05-11: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-05-07: no offers",
-  "YUL-CGO 2027-03-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-03-11: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-26: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-30: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-04-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-03-15: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-26: RuntimeError: throttled by Google; run stopped",
-  "YUL-CGO: time budget reached",
-  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes"
+  "YUL-PEK matrix 2027-07-20->2027-08-31: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-11->2027-08-22: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-04->2027-08-15: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-09->2027-08-20: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-05-26->2027-07-07: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-04-23->2027-06-04: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-04-05->2027-05-17: RuntimeError: throttled by Google; run stopped",
+  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
+  "YUL-CGO: time budget reached"
  ]
 }
