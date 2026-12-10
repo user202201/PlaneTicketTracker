@@ -1,18 +1,19 @@
 {
- "updated": "2026-12-10T00:02:39Z",
- "ok": 2534,
- "failed": 8,
+ "updated": "2026-12-10T00:59:27Z",
+ "ok": 2114,
+ "failed": 0,
  "errors": [
-  "YUL-CGO 2027-07-26: no offers",
-  "YUL-CGO 2027-05-11: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-03-15: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-30: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-30: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-08-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-22: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-26: RuntimeError: throttled by Google; run stopped",
-  "YUL-CGO: time budget reached",
+  "YUL-PEK matrix 2027-03-20->2027-05-01: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-03-14->2027-04-25: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-03-01->2027-04-12: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-03-02->2027-04-13: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-05-27->2027-07-08: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-07->2027-08-18: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-31->2027-09-11: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-14->2027-08-25: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-24->2027-09-04: RuntimeError: throttled by Google; run stopped",
+  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
   "YUL-PVG: time budget reached",
-  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes"
+  "YUL-CGO: time budget reached"
  ]
 }
