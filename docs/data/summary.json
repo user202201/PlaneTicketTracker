@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:52:57Z",
+ "updated": "2026-12-11T17:44:46Z",
  "routes": {
   "YUL-PEK": {
    "days": 38,
@@ -384,11 +384,11 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 2320, 6月 3484, 7月 3501 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 2276, 6月 3484, 7月 3501 CAD"
      },
      {
       "c": "good",
-      "t": "当前最便宜的组合：08-07 出发 / 09-08 返程 1972 CAD; 08-09 出发 / 09-08 返程 1987 CAD; 08-12 出发 / 09-10 返程 2017 CAD"
+      "t": "当前最便宜的组合：08-07 出发 / 09-08 返程 1972 CAD; 08-09 出发 / 09-08 返程 1987 CAD; 08-10 出发 / 09-10 返程 2017 CAD"
      },
      {
       "c": "info",
@@ -396,7 +396,7 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-04）：6月 +3.6%, 7月 +5.4%, 8月 -0.7%"
+      "t": "近一周变化（对比 2026-12-04）：6月 +3.6%, 7月 +5.4%, 8月 -2.6%"
      },
      {
       "c": "good",
@@ -418,11 +418,11 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 2320, Jun 3484, Jul 3501 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 2276, Jun 3484, Jul 3501 CAD"
      },
      {
       "c": "good",
-      "t": "Cheapest combinations now: depart 08-07 / return 09-08 1972 CAD; depart 08-09 / return 09-08 1987 CAD; depart 08-12 / return 09-10 2017 CAD"
+      "t": "Cheapest combinations now: depart 08-07 / return 09-08 1972 CAD; depart 08-09 / return 09-08 1987 CAD; depart 08-10 / return 09-10 2017 CAD"
      },
      {
       "c": "info",
@@ -430,7 +430,7 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-04): Jun +3.6%, Jul +5.4%, Aug -0.7%"
+      "t": "Change over the past week (vs 2026-12-04): Jun +3.6%, Jul +5.4%, Aug -2.6%"
      },
      {
       "c": "good",
@@ -452,11 +452,11 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2320, juin 3484, juil. 3501 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2276, juin 3484, juil. 3501 CAD"
      },
      {
       "c": "good",
-      "t": "Combinaisons les moins chères : départ 08-07 / retour 09-08 1972 CAD; départ 08-09 / retour 09-08 1987 CAD; départ 08-12 / retour 09-10 2017 CAD"
+      "t": "Combinaisons les moins chères : départ 08-07 / retour 09-08 1972 CAD; départ 08-09 / retour 09-08 1987 CAD; départ 08-10 / retour 09-10 2017 CAD"
      },
      {
       "c": "info",
@@ -464,7 +464,7 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-04) : juin +3.6%, juil. +5.4%, août -0.7%"
+      "t": "Évolution sur la semaine (vs 2026-12-04) : juin +3.6%, juil. +5.4%, août -2.6%"
      },
      {
       "c": "good",
