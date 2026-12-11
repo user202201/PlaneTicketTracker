@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:17:48Z",
+ "updated": "2026-12-11T15:12:01Z",
  "routes": {
   "YUL-PEK": {
    "days": 38,
@@ -384,7 +384,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 2320, 6月 3489, 7月 3501 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 2320, 6月 3484, 7月 3501 CAD"
      },
      {
       "c": "good",
@@ -396,7 +396,7 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-04）：6月 +3.8%, 7月 +5.4%, 8月 -0.7%"
+      "t": "近一周变化（对比 2026-12-04）：6月 +3.6%, 7月 +5.4%, 8月 -0.7%"
      },
      {
       "c": "good",
@@ -418,7 +418,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 2320, Jun 3489, Jul 3501 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 2320, Jun 3484, Jul 3501 CAD"
      },
      {
       "c": "good",
@@ -430,7 +430,7 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-04): Jun +3.8%, Jul +5.4%, Aug -0.7%"
+      "t": "Change over the past week (vs 2026-12-04): Jun +3.6%, Jul +5.4%, Aug -0.7%"
      },
      {
       "c": "good",
@@ -452,7 +452,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2320, juin 3489, juil. 3501 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2320, juin 3484, juil. 3501 CAD"
      },
      {
       "c": "good",
@@ -464,7 +464,7 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-04) : juin +3.8%, juil. +5.4%, août -0.7%"
+      "t": "Évolution sur la semaine (vs 2026-12-04) : juin +3.6%, juil. +5.4%, août -0.7%"
      },
      {
       "c": "good",
