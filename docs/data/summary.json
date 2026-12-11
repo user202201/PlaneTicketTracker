@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:29:35Z",
+ "updated": "2026-12-11T19:26:51Z",
  "routes": {
   "YUL-PEK": {
    "days": 38,
@@ -384,7 +384,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 2276, 6月 3479, 7月 3501 CAD"
+      "t": "各月当前平均最低价（低→高）：8月 2276, 6月 3479, 7月 3573 CAD"
      },
      {
       "c": "good",
@@ -396,7 +396,7 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-04）：6月 +3.5%, 7月 +5.4%, 8月 -2.6%"
+      "t": "近一周变化（对比 2026-12-04）：6月 +3.5%, 7月 +7.6%, 8月 -2.6%"
      },
      {
       "c": "good",
@@ -408,7 +408,7 @@
      },
      {
       "c": "wait",
-      "t": "7月：高于已观察低点 12% 且一周涨 5%，上涨中，不想再涨可尽早决定。"
+      "t": "7月：高于已观察低点 14% 且一周涨 8%，上涨中，不想再涨可尽早决定。"
      }
     ],
     "en": [
@@ -418,7 +418,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 2276, Jun 3479, Jul 3501 CAD"
+      "t": "Current average lowest price by month (low→high): Aug 2276, Jun 3479, Jul 3573 CAD"
      },
      {
       "c": "good",
@@ -430,7 +430,7 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-04): Jun +3.5%, Jul +5.4%, Aug -2.6%"
+      "t": "Change over the past week (vs 2026-12-04): Jun +3.5%, Jul +7.6%, Aug -2.6%"
      },
      {
       "c": "good",
@@ -442,7 +442,7 @@
      },
      {
       "c": "wait",
-      "t": "Jul: 12% above the lowest seen and up 5% this week — rising; decide soon if you don't want to pay more."
+      "t": "Jul: 14% above the lowest seen and up 8% this week — rising; decide soon if you don't want to pay more."
      }
     ],
     "fr": [
@@ -452,7 +452,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2276, juin 3479, juil. 3501 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 2276, juin 3479, juil. 3573 CAD"
      },
      {
       "c": "good",
@@ -464,7 +464,7 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-04) : juin +3.5%, juil. +5.4%, août -2.6%"
+      "t": "Évolution sur la semaine (vs 2026-12-04) : juin +3.5%, juil. +7.6%, août -2.6%"
      },
      {
       "c": "good",
@@ -476,7 +476,7 @@
      },
      {
       "c": "wait",
-      "t": "juil. : 12 % au-dessus du minimum observé et +5 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "juil. : 14 % au-dessus du minimum observé et +8 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
      }
     ]
    }
