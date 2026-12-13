@@ -1,16 +1,23 @@
 {
- "updated": "2026-12-13T16:18:50Z",
- "ok": 1768,
- "failed": 0,
+ "updated": "2026-12-13T17:17:06Z",
+ "ok": 1767,
+ "failed": 7,
  "errors": [
-  "YUL-PEK matrix 2027-04-22->2027-06-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-26->2027-09-06: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). T",
-  "YUL-PEK matrix 2027-07-29->2027-09-09: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). T",
-  "YUL-PEK matrix 2027-07-15->2027-08-26: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-20->2027-08-31: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). T",
-  "YUL-PEK matrix 2027-07-11->2027-08-22: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-09->2027-08-20: RuntimeError: throttled by Google; run stopped",
-  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
-  "YUL-CGO: time budget reached"
+  "YUL-CGO calendar 2027-03 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
+  "YUL-CGO calendar 2027-04 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
+  "YUL-CGO calendar 2027-05 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
+  "YUL-CGO calendar 2027-07 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
+  "YUL-CGO calendar 2027-08 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
+  "YUL-CGO calendar 2027-10 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
+  "YUL-CGO 2027-07-11: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-CGO 2027-04-07: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-CGO 2027-05-11: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-CGO 2027-06-26: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-CGO 2027-05-03: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-CGO 2027-03-11: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-CGO 2027-07-26: RuntimeError: throttled by Google; run stopped",
+  "YUL-CGO: time budget reached",
+  "YUL-PVG: time budget reached",
+  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes"
  ]
 }
