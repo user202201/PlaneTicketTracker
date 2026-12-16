@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:26:33Z",
+ "updated": "2026-12-16T19:08:43Z",
  "ok": 1791,
  "failed": 0,
  "errors": [
@@ -11,6 +11,7 @@
   "YUL-PEK matrix 2027-03-25->2027-05-06: RuntimeError: no result after 2 attempts (empty/error response)",
   "YUL-PEK matrix 2027-03-28->2027-05-09: RuntimeError: throttled by Google; run stopped",
   "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
+  "YUL-PVG: time budget reached",
   "YUL-CGO: time budget reached"
  ]
 }
