@@ -1,22 +1,17 @@
 {
- "updated": "2026-12-19T03:18:10Z",
+ "updated": "2026-12-19T04:16:13Z",
  "ok": 293,
  "failed": 1,
  "errors": [
-  "YUL-PVG calendar 2027-05 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
-  "YUL-PVG calendar 2027-06 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
-  "YUL-PVG calendar 2027-07 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
-  "YUL-PVG calendar 2027-08 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
-  "YUL-PVG calendar 2027-10 28-32d: SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be malformed, rate-limited, or",
-  "YUL-PEK matrix 2027-10-03->2027-11-14: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). T",
-  "YUL-PEK matrix 2027-07-02->2027-08-13: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). T",
-  "YUL-PEK matrix 2027-04-23->2027-06-04: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). T",
-  "YUL-PEK matrix 2027-06-21->2027-08-02: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-15->2027-08-26: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-08-01->2027-09-12: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-20->2027-08-31: RuntimeError: throttled by Google; run stopped",
+  "YUL-PEK matrix 2027-10-03->2027-11-14: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-02->2027-08-13: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-04-23->2027-06-04: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-29->2027-09-09: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-20->2027-08-31: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-30->2027-09-10: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-06-18->2027-07-30: RuntimeError: throttled by Google; run stopped",
   "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
-  "YUL-CGO: time budget reached",
-  "YUL-PVG: time budget reached"
+  "YUL-PVG: time budget reached",
+  "YUL-CGO: time budget reached"
  ]
 }
