@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-19T18:16:35Z",
- "ok": 1055,
- "failed": 0,
+ "updated": "2026-12-19T20:03:06Z",
+ "ok": 1061,
+ "failed": 8,
  "errors": [
-  "YUL-PEK matrix 2027-10-03->2027-11-14: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-04-23->2027-06-04: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-06-18->2027-07-30: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-06-29->2027-08-10: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-06-21->2027-08-02: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-30->2027-09-10: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-08-01->2027-09-12: RuntimeError: throttled by Google; run stopped",
-  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
+  "YUL-PVG 2027-06-26: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-07-26: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-04-11: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-07-03: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-06-30: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-08-03: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-03-03: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-07-15: RuntimeError: throttled by Google; run stopped",
+  "YUL-PVG: time budget reached",
   "YUL-CGO: time budget reached",
-  "YUL-PVG: time budget reached"
+  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes"
  ]
 }
