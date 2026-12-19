@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-19T09:55:34Z",
+ "updated": "2026-12-19T10:47:08Z",
  "routes": {
   "YUL-PEK": {
-   "days": 45,
-   "latest": "2026-12-18",
+   "days": 46,
+   "latest": "2026-12-19",
    "bullets": {
     "zh": [
      {
       "c": "info",
-      "t": "已收集 45 天的数据（最新：2026-12-18）。"
+      "t": "已收集 46 天的数据（最新：2026-12-19）。"
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：4月 1657, 3月 1736, 5月 1800, 8月 2016, 10月 2127, 6月 2262, 7月 2327 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1657, 3月 1738, 5月 1802, 8月 2017, 10月 2130, 6月 2239, 7月 2332 CAD"
      },
      {
       "c": "good",
-      "t": "当前最便宜的组合：03-16 出发 / 04-13 返程 1609 CAD; 03-16 出发 / 04-15 返程 1609 CAD; 03-17 出发 / 04-14 返程 1609 CAD"
+      "t": "当前最便宜的组合：03-16 出发 / 04-13 返程 1609 CAD; 03-16 出发 / 04-14 返程 1609 CAD; 03-16 出发 / 04-15 返程 1609 CAD"
      },
      {
       "c": "info",
-      "t": "出发星期：周三出发平均比当月均价低 1.6%，周五出发最贵（高 1.2%）。"
+      "t": "出发星期：周三出发平均比当月均价低 1.7%，周六出发最贵（高 1.2%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 2.4%）。"
+      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 2.6%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-11）：3月 -7.3%, 4月 -10.3%, 5月 -3.8%, 6月 -2.1%, 7月 -0.7%, 8月 +0.2%, 10月 +1.0%"
+      "t": "近一周变化（对比 2026-12-12）：3月 +0.3%, 4月 -0.1%, 5月 +0.7%, 6月 -3.2%, 7月 -0.1%, 8月 +0.1%, 10月 +0.5%"
      },
      {
       "c": "good",
@@ -70,27 +70,27 @@
     "en": [
      {
       "c": "info",
-      "t": "Collected 45 days of data (latest: 2026-12-18)."
+      "t": "Collected 46 days of data (latest: 2026-12-19)."
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Apr 1657, Mar 1736, May 1800, Aug 2016, Oct 2127, Jun 2262, Jul 2327 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1657, Mar 1738, May 1802, Aug 2017, Oct 2130, Jun 2239, Jul 2332 CAD"
      },
      {
       "c": "good",
-      "t": "Cheapest combinations now: depart 03-16 / return 04-13 1609 CAD; depart 03-16 / return 04-15 1609 CAD; depart 03-17 / return 04-14 1609 CAD"
+      "t": "Cheapest combinations now: depart 03-16 / return 04-13 1609 CAD; depart 03-16 / return 04-14 1609 CAD; depart 03-16 / return 04-15 1609 CAD"
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Wed is on average 1.6% below the monthly average; Fri is the most expensive (1.2% above)."
+      "t": "Departure weekday: leaving on Wed is on average 1.7% below the monthly average; Sat is the most expensive (1.2% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (2.4% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (2.6% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-11): Mar -7.3%, Apr -10.3%, May -3.8%, Jun -2.1%, Jul -0.7%, Aug +0.2%, Oct +1.0%"
+      "t": "Change over the past week (vs 2026-12-12): Mar +0.3%, Apr -0.1%, May +0.7%, Jun -3.2%, Jul -0.1%, Aug +0.1%, Oct +0.5%"
      },
      {
       "c": "good",
@@ -132,27 +132,27 @@
     "fr": [
      {
       "c": "info",
-      "t": "45 jours de données collectés (dernier : 2026-12-18)."
+      "t": "46 jours de données collectés (dernier : 2026-12-19)."
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1657, mars 1736, mai 1800, août 2016, oct. 2127, juin 2262, juil. 2327 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1657, mars 1738, mai 1802, août 2017, oct. 2130, juin 2239, juil. 2332 CAD"
      },
      {
       "c": "good",
-      "t": "Combinaisons les moins chères : départ 03-16 / retour 04-13 1609 CAD; départ 03-16 / retour 04-15 1609 CAD; départ 03-17 / retour 04-14 1609 CAD"
+      "t": "Combinaisons les moins chères : départ 03-16 / retour 04-13 1609 CAD; départ 03-16 / retour 04-14 1609 CAD; départ 03-16 / retour 04-15 1609 CAD"
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le mer. coûte en moyenne 1.6 % de moins que la moyenne du mois ; le ven. est le plus cher (1.2 % au-dessus)."
+      "t": "Jour de départ : partir le mer. coûte en moyenne 1.7 % de moins que la moyenne du mois ; le sam. est le plus cher (1.2 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (2.4 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (2.6 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-11) : mars -7.3%, avr. -10.3%, mai -3.8%, juin -2.1%, juil. -0.7%, août +0.2%, oct. +1.0%"
+      "t": "Évolution sur la semaine (vs 2026-12-12) : mars +0.3%, avr. -0.1%, mai +0.7%, juin -3.2%, juil. -0.1%, août +0.1%, oct. +0.5%"
      },
      {
       "c": "good",
