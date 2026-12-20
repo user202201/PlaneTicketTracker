@@ -1,21 +1,17 @@
 {
- "updated": "2026-12-19T23:30:43Z",
- "ok": 1583,
- "failed": 12,
+ "updated": "2026-12-20T00:19:03Z",
+ "ok": 612,
+ "failed": 2,
  "errors": [
-  "YUL-PVG 2027-07-26: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PVG 2027-08-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-04-11: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-04-15: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-30: no offers",
-  "YUL-CGO 2027-07-15: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-30: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-07-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-06-26: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-10-03: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-05-07: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-CGO 2027-05-11: RuntimeError: throttled by Google; run stopped",
-  "YUL-CGO: time budget reached",
-  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes"
+  "YUL-PEK matrix 2027-10-03->2027-11-14: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-10-04->2027-11-15: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-08-01->2027-09-12: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-01->2027-08-12: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-07-30->2027-09-10: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-04-23->2027-06-04: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PEK matrix 2027-06-29->2027-08-10: RuntimeError: throttled by Google; run stopped",
+  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
+  "YUL-PVG: time budget reached",
+  "YUL-CGO: time budget reached"
  ]
 }
