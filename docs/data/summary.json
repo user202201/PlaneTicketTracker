@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:42:24Z",
+ "updated": "2026-12-20T05:32:31Z",
  "routes": {
   "YUL-PEK": {
    "days": 46,
@@ -194,17 +194,17 @@
    }
   },
   "YUL-PVG": {
-   "days": 46,
-   "latest": "2026-12-19",
+   "days": 47,
+   "latest": "2026-12-20",
    "bullets": {
     "zh": [
      {
       "c": "info",
-      "t": "已收集 46 天的数据（最新：2026-12-19）。"
+      "t": "已收集 47 天的数据（最新：2026-12-20）。"
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：3月 1817, 4月 1866, 5月 1927, 10月 2110, 6月 2176 CAD"
+      "t": "各月当前平均最低价（低→高）：3月 1817, 4月 1866, 5月 1927, 10月 2098, 6月 2199 CAD"
      },
      {
       "c": "good",
@@ -212,7 +212,7 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周一出发平均比当月均价低 1.1%，周六出发最贵（高 1.5%）。"
+      "t": "出发星期：周一出发平均比当月均价低 1.2%，周六出发最贵（高 1.8%）。"
      },
      {
       "c": "info",
@@ -220,7 +220,7 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-12）：3月 +7.6%, 4月 +10.8%, 5月 +1.5%, 6月 +2.9%, 10月 -0.1%"
+      "t": "近一周变化（对比 2026-12-13）：3月 +7.7%, 4月 +10.9%, 5月 +1.5%, 6月 +1.1%, 10月 +0.3%"
      },
      {
       "c": "wait",
@@ -240,21 +240,21 @@
      },
      {
       "c": "good",
-      "t": "6月：低于观察期均价，高于最低点 3%，可继续观察。"
+      "t": "6月：低于观察期均价，高于最低点 4%，可继续观察。"
      },
      {
       "c": "info",
-      "t": "买票星期：周四查到的价格平均比前后一周均价低 0.4%，周二最高（高 0.1%）。差异在 1–2% 以内时没有实际意义。"
+      "t": "买票星期：周日查到的价格平均比前后一周均价低 0.2%，周二最高（高 0.1%）。差异在 1–2% 以内时没有实际意义。"
      }
     ],
     "en": [
      {
       "c": "info",
-      "t": "Collected 46 days of data (latest: 2026-12-19)."
+      "t": "Collected 47 days of data (latest: 2026-12-20)."
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Mar 1817, Apr 1866, May 1927, Oct 2110, Jun 2176 CAD"
+      "t": "Current average lowest price by month (low→high): Mar 1817, Apr 1866, May 1927, Oct 2098, Jun 2199 CAD"
      },
      {
       "c": "good",
@@ -262,7 +262,7 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Mon is on average 1.1% below the monthly average; Sat is the most expensive (1.5% above)."
+      "t": "Departure weekday: leaving on Mon is on average 1.2% below the monthly average; Sat is the most expensive (1.8% above)."
      },
      {
       "c": "info",
@@ -270,7 +270,7 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-12): Mar +7.6%, Apr +10.8%, May +1.5%, Jun +2.9%, Oct -0.1%"
+      "t": "Change over the past week (vs 2026-12-13): Mar +7.7%, Apr +10.9%, May +1.5%, Jun +1.1%, Oct +0.3%"
      },
      {
       "c": "wait",
@@ -290,21 +290,21 @@
      },
      {
       "c": "good",
-      "t": "Jun: below the average over the observed period, 3% above the lowest — keep watching."
+      "t": "Jun: below the average over the observed period, 4% above the lowest — keep watching."
      },
      {
       "c": "info",
-      "t": "Best day to buy: prices seen on Thu are on average 0.4% below the surrounding week; Tue is the highest (0.1% above). Differences within 1–2% are not meaningful."
+      "t": "Best day to buy: prices seen on Sun are on average 0.2% below the surrounding week; Tue is the highest (0.1% above). Differences within 1–2% are not meaningful."
      }
     ],
     "fr": [
      {
       "c": "info",
-      "t": "46 jours de données collectés (dernier : 2026-12-19)."
+      "t": "47 jours de données collectés (dernier : 2026-12-20)."
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : mars 1817, avr. 1866, mai 1927, oct. 2110, juin 2176 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : mars 1817, avr. 1866, mai 1927, oct. 2098, juin 2199 CAD"
      },
      {
       "c": "good",
@@ -312,7 +312,7 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le lun. coûte en moyenne 1.1 % de moins que la moyenne du mois ; le sam. est le plus cher (1.5 % au-dessus)."
+      "t": "Jour de départ : partir le lun. coûte en moyenne 1.2 % de moins que la moyenne du mois ; le sam. est le plus cher (1.8 % au-dessus)."
      },
      {
       "c": "info",
@@ -320,7 +320,7 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-12) : mars +7.6%, avr. +10.8%, mai +1.5%, juin +2.9%, oct. -0.1%"
+      "t": "Évolution sur la semaine (vs 2026-12-13) : mars +7.7%, avr. +10.9%, mai +1.5%, juin +1.1%, oct. +0.3%"
      },
      {
       "c": "wait",
@@ -340,11 +340,11 @@
      },
      {
       "c": "good",
-      "t": "juin : sous la moyenne observée, 3 % au-dessus du minimum — continuez à surveiller."
+      "t": "juin : sous la moyenne observée, 4 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "info",
-      "t": "Meilleur jour pour acheter : les prix du jeu. sont en moyenne 0.4 % sous la semaine environnante ; le mar. est le plus élevé (0.1 % au-dessus). Un écart de 1 à 2 % n'est pas significatif."
+      "t": "Meilleur jour pour acheter : les prix du dim. sont en moyenne 0.2 % sous la semaine environnante ; le mar. est le plus élevé (0.1 % au-dessus). Un écart de 1 à 2 % n'est pas significatif."
      }
     ]
    }
