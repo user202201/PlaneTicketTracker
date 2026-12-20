@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:10:17Z",
+ "updated": "2026-12-20T09:06:52Z",
  "routes": {
   "YUL-PEK": {
    "days": 47,
@@ -12,15 +12,15 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：4月 1657, 5月 1801, 8月 2017, 10月 2126, 6月 2239, 7月 2334 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1657, 3月 1736, 5月 1801, 8月 2017, 10月 2126, 6月 2239, 7月 2334 CAD"
      },
      {
       "c": "good",
-      "t": "当前最便宜的组合：04-01 出发 / 04-29 返程 1609 CAD; 04-01 出发 / 05-03 返程 1609 CAD; 04-04 出发 / 05-03 返程 1609 CAD"
+      "t": "当前最便宜的组合：03-16 出发 / 04-13 返程 1609 CAD; 03-16 出发 / 04-14 返程 1609 CAD; 03-16 出发 / 04-15 返程 1609 CAD"
      },
      {
       "c": "info",
-      "t": "出发星期：周三出发平均比当月均价低 1.2%，周六出发最贵（高 1.0%）。"
+      "t": "出发星期：周三出发平均比当月均价低 1.7%，周六出发最贵（高 1.2%）。"
      },
      {
       "c": "info",
@@ -28,11 +28,15 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-13）：4月 -0.1%, 5月 +0.5%, 6月 -3.2%, 7月 -0.2%, 8月 -0.1%, 10月 +0.3%"
+      "t": "近一周变化（对比 2026-12-13）：3月 +0.1%, 4月 -0.1%, 5月 +0.5%, 6月 -3.2%, 7月 -0.2%, 8月 -0.1%, 10月 +0.3%"
      },
      {
       "c": "good",
       "t": "4月：接近已观察到的最低价，价格合适可考虑入手。"
+     },
+     {
+      "c": "good",
+      "t": "3月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "good",
@@ -70,15 +74,15 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Apr 1657, May 1801, Aug 2017, Oct 2126, Jun 2239, Jul 2334 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1657, Mar 1736, May 1801, Aug 2017, Oct 2126, Jun 2239, Jul 2334 CAD"
      },
      {
       "c": "good",
-      "t": "Cheapest combinations now: depart 04-01 / return 04-29 1609 CAD; depart 04-01 / return 05-03 1609 CAD; depart 04-04 / return 05-03 1609 CAD"
+      "t": "Cheapest combinations now: depart 03-16 / return 04-13 1609 CAD; depart 03-16 / return 04-14 1609 CAD; depart 03-16 / return 04-15 1609 CAD"
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Wed is on average 1.2% below the monthly average; Sat is the most expensive (1.0% above)."
+      "t": "Departure weekday: leaving on Wed is on average 1.7% below the monthly average; Sat is the most expensive (1.2% above)."
      },
      {
       "c": "info",
@@ -86,11 +90,15 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-13): Apr -0.1%, May +0.5%, Jun -3.2%, Jul -0.2%, Aug -0.1%, Oct +0.3%"
+      "t": "Change over the past week (vs 2026-12-13): Mar +0.1%, Apr -0.1%, May +0.5%, Jun -3.2%, Jul -0.2%, Aug -0.1%, Oct +0.3%"
      },
      {
       "c": "good",
       "t": "Apr: close to the lowest price seen so far — a reasonable time to buy."
+     },
+     {
+      "c": "good",
+      "t": "Mar: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "good",
@@ -128,15 +136,15 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1657, mai 1801, août 2017, oct. 2126, juin 2239, juil. 2334 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1657, mars 1736, mai 1801, août 2017, oct. 2126, juin 2239, juil. 2334 CAD"
      },
      {
       "c": "good",
-      "t": "Combinaisons les moins chères : départ 04-01 / retour 04-29 1609 CAD; départ 04-01 / retour 05-03 1609 CAD; départ 04-04 / retour 05-03 1609 CAD"
+      "t": "Combinaisons les moins chères : départ 03-16 / retour 04-13 1609 CAD; départ 03-16 / retour 04-14 1609 CAD; départ 03-16 / retour 04-15 1609 CAD"
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le mer. coûte en moyenne 1.2 % de moins que la moyenne du mois ; le sam. est le plus cher (1.0 % au-dessus)."
+      "t": "Jour de départ : partir le mer. coûte en moyenne 1.7 % de moins que la moyenne du mois ; le sam. est le plus cher (1.2 % au-dessus)."
      },
      {
       "c": "info",
@@ -144,11 +152,15 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-13) : avr. -0.1%, mai +0.5%, juin -3.2%, juil. -0.2%, août -0.1%, oct. +0.3%"
+      "t": "Évolution sur la semaine (vs 2026-12-13) : mars +0.1%, avr. -0.1%, mai +0.5%, juin -3.2%, juil. -0.2%, août -0.1%, oct. +0.3%"
      },
      {
       "c": "good",
       "t": "avr. : proche du prix le plus bas observé — bon moment pour acheter."
+     },
+     {
+      "c": "good",
+      "t": "mars : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "good",
