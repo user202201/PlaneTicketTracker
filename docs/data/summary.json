@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:35:42Z",
+ "updated": "2026-12-24T12:33:59Z",
  "routes": {
   "YUL-PEK": {
    "days": 51,
@@ -12,7 +12,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：4月 1632, 3月 1702, 5月 1800, 10月 1964, 6月 2087, 7月 2091 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1632, 3月 1702, 5月 1800, 8月 1954, 10月 1964, 6月 2087, 7月 2091 CAD"
      },
      {
       "c": "good",
@@ -20,15 +20,15 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周三出发平均比当月均价低 1.9%，周四出发最贵（高 1.5%）。"
+      "t": "出发星期：周三出发平均比当月均价低 1.9%，周四出发最贵（高 1.6%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 30 天平均最便宜（比同一出发日的最低价高 3.3%）。"
+      "t": "停留天数：在 28–32 天中，停留 30 天平均最便宜（比同一出发日的最低价高 3.2%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-17）：3月 -1.7%, 4月 -1.5%, 5月 -0.0%, 6月 -8.1%, 7月 -10.3%, 10月 -7.6%"
+      "t": "近一周变化（对比 2026-12-17）：3月 -1.7%, 4月 -1.5%, 5月 -0.0%, 6月 -8.1%, 7月 -10.3%, 8月 -2.8%, 10月 -7.6%"
      },
      {
       "c": "good",
@@ -41,6 +41,10 @@
      {
       "c": "good",
       "t": "5月：接近已观察到的最低价，价格合适可考虑入手。"
+     },
+     {
+      "c": "good",
+      "t": "8月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "good",
@@ -70,7 +74,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Apr 1632, Mar 1702, May 1800, Oct 1964, Jun 2087, Jul 2091 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1632, Mar 1702, May 1800, Aug 1954, Oct 1964, Jun 2087, Jul 2091 CAD"
      },
      {
       "c": "good",
@@ -78,15 +82,15 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Wed is on average 1.9% below the monthly average; Thu is the most expensive (1.5% above)."
+      "t": "Departure weekday: leaving on Wed is on average 1.9% below the monthly average; Thu is the most expensive (1.6% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 30 days is cheapest on average (3.3% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 30 days is cheapest on average (3.2% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-17): Mar -1.7%, Apr -1.5%, May -0.0%, Jun -8.1%, Jul -10.3%, Oct -7.6%"
+      "t": "Change over the past week (vs 2026-12-17): Mar -1.7%, Apr -1.5%, May -0.0%, Jun -8.1%, Jul -10.3%, Aug -2.8%, Oct -7.6%"
      },
      {
       "c": "good",
@@ -99,6 +103,10 @@
      {
       "c": "good",
       "t": "May: close to the lowest price seen so far — a reasonable time to buy."
+     },
+     {
+      "c": "good",
+      "t": "Aug: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "good",
@@ -128,7 +136,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1632, mars 1702, mai 1800, oct. 1964, juin 2087, juil. 2091 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1632, mars 1702, mai 1800, août 1954, oct. 1964, juin 2087, juil. 2091 CAD"
      },
      {
       "c": "good",
@@ -136,15 +144,15 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le mer. coûte en moyenne 1.9 % de moins que la moyenne du mois ; le jeu. est le plus cher (1.5 % au-dessus)."
+      "t": "Jour de départ : partir le mer. coûte en moyenne 1.9 % de moins que la moyenne du mois ; le jeu. est le plus cher (1.6 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 30 jours est le moins cher en moyenne (3.3 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 30 jours est le moins cher en moyenne (3.2 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-17) : mars -1.7%, avr. -1.5%, mai -0.0%, juin -8.1%, juil. -10.3%, oct. -7.6%"
+      "t": "Évolution sur la semaine (vs 2026-12-17) : mars -1.7%, avr. -1.5%, mai -0.0%, juin -8.1%, juil. -10.3%, août -2.8%, oct. -7.6%"
      },
      {
       "c": "good",
@@ -157,6 +165,10 @@
      {
       "c": "good",
       "t": "mai : proche du prix le plus bas observé — bon moment pour acheter."
+     },
+     {
+      "c": "good",
+      "t": "août : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "good",
@@ -182,17 +194,17 @@
    }
   },
   "YUL-PVG": {
-   "days": 50,
-   "latest": "2026-12-23",
+   "days": 51,
+   "latest": "2026-12-24",
    "bullets": {
     "zh": [
      {
       "c": "info",
-      "t": "已收集 50 天的数据（最新：2026-12-23）。"
+      "t": "已收集 51 天的数据（最新：2026-12-24）。"
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：8月 1885, 3月 1939, 4月 1964, 5月 2030, 10月 2106, 6月 2187, 7月 2199 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1838, 8月 1874, 5月 1929, 10月 1967, 6月 2171, 7月 2180 CAD"
      },
      {
       "c": "good",
@@ -200,43 +212,39 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周日出发平均比当月均价低 2.3%，周五出发最贵（高 2.8%）。"
+      "t": "出发星期：周日出发平均比当月均价低 1.7%，周五出发最贵（高 2.1%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 28 天平均最便宜（比同一出发日的最低价高 3.4%）。"
+      "t": "停留天数：在 28–32 天中，停留 28 天平均最便宜（比同一出发日的最低价高 2.9%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-16）：3月 +9.4%, 4月 +7.0%, 5月 +5.5%, 6月 +1.1%, 7月 +3.6%, 8月 +7.0%, 10月 +0.8%"
+      "t": "近一周变化（对比 2026-12-17）：4月 -1.5%, 5月 +0.2%, 6月 +0.2%, 7月 +2.6%, 8月 +6.3%, 10月 -6.1%"
      },
      {
       "c": "wait",
-      "t": "8月：高于已观察低点 10% 且一周涨 7%，上涨中，不想再涨可尽早决定。"
+      "t": "4月：高于观察期均价，高于最低点 9%，建议观望。"
      },
      {
       "c": "wait",
-      "t": "3月：高于已观察低点 23% 且一周涨 9%，上涨中，不想再涨可尽早决定。"
+      "t": "8月：高于已观察低点 9% 且一周涨 6%，上涨中，不想再涨可尽早决定。"
      },
      {
       "c": "wait",
-      "t": "4月：高于已观察低点 17% 且一周涨 7%，上涨中，不想再涨可尽早决定。"
-     },
-     {
-      "c": "wait",
-      "t": "5月：高于已观察低点 13% 且一周涨 5%，上涨中，不想再涨可尽早决定。"
-     },
-     {
-      "c": "wait",
-      "t": "10月：高于观察期均价，高于最低点 5%，建议观望。"
+      "t": "5月：高于观察期均价，高于最低点 7%，建议观望。"
      },
      {
       "c": "good",
-      "t": "6月：低于观察期均价，高于最低点 4%，可继续观察。"
+      "t": "10月：接近已观察到的最低价，价格合适可考虑入手。"
+     },
+     {
+      "c": "good",
+      "t": "6月：低于观察期均价，高于最低点 3%，可继续观察。"
      },
      {
       "c": "wait",
-      "t": "7月：高于已观察低点 5% 且一周涨 4%，上涨中，不想再涨可尽早决定。"
+      "t": "7月：高于观察期均价，高于最低点 4%，建议观望。"
      },
      {
       "c": "info",
@@ -246,11 +254,11 @@
     "en": [
      {
       "c": "info",
-      "t": "Collected 50 days of data (latest: 2026-12-23)."
+      "t": "Collected 51 days of data (latest: 2026-12-24)."
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Aug 1885, Mar 1939, Apr 1964, May 2030, Oct 2106, Jun 2187, Jul 2199 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1838, Aug 1874, May 1929, Oct 1967, Jun 2171, Jul 2180 CAD"
      },
      {
       "c": "good",
@@ -258,43 +266,39 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Sun is on average 2.3% below the monthly average; Fri is the most expensive (2.8% above)."
+      "t": "Departure weekday: leaving on Sun is on average 1.7% below the monthly average; Fri is the most expensive (2.1% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 28 days is cheapest on average (3.4% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 28 days is cheapest on average (2.9% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-16): Mar +9.4%, Apr +7.0%, May +5.5%, Jun +1.1%, Jul +3.6%, Aug +7.0%, Oct +0.8%"
+      "t": "Change over the past week (vs 2026-12-17): Apr -1.5%, May +0.2%, Jun +0.2%, Jul +2.6%, Aug +6.3%, Oct -6.1%"
      },
      {
       "c": "wait",
-      "t": "Aug: 10% above the lowest seen and up 7% this week — rising; decide soon if you don't want to pay more."
+      "t": "Apr: above the observed average, 9% above the lowest — suggest waiting."
      },
      {
       "c": "wait",
-      "t": "Mar: 23% above the lowest seen and up 9% this week — rising; decide soon if you don't want to pay more."
+      "t": "Aug: 9% above the lowest seen and up 6% this week — rising; decide soon if you don't want to pay more."
      },
      {
       "c": "wait",
-      "t": "Apr: 17% above the lowest seen and up 7% this week — rising; decide soon if you don't want to pay more."
-     },
-     {
-      "c": "wait",
-      "t": "May: 13% above the lowest seen and up 5% this week — rising; decide soon if you don't want to pay more."
-     },
-     {
-      "c": "wait",
-      "t": "Oct: above the observed average, 5% above the lowest — suggest waiting."
+      "t": "May: above the observed average, 7% above the lowest — suggest waiting."
      },
      {
       "c": "good",
-      "t": "Jun: below the average over the observed period, 4% above the lowest — keep watching."
+      "t": "Oct: close to the lowest price seen so far — a reasonable time to buy."
+     },
+     {
+      "c": "good",
+      "t": "Jun: below the average over the observed period, 3% above the lowest — keep watching."
      },
      {
       "c": "wait",
-      "t": "Jul: 5% above the lowest seen and up 4% this week — rising; decide soon if you don't want to pay more."
+      "t": "Jul: above the observed average, 4% above the lowest — suggest waiting."
      },
      {
       "c": "info",
@@ -304,11 +308,11 @@
     "fr": [
      {
       "c": "info",
-      "t": "50 jours de données collectés (dernier : 2026-12-23)."
+      "t": "51 jours de données collectés (dernier : 2026-12-24)."
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : août 1885, mars 1939, avr. 1964, mai 2030, oct. 2106, juin 2187, juil. 2199 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1838, août 1874, mai 1929, oct. 1967, juin 2171, juil. 2180 CAD"
      },
      {
       "c": "good",
@@ -316,43 +320,39 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le dim. coûte en moyenne 2.3 % de moins que la moyenne du mois ; le ven. est le plus cher (2.8 % au-dessus)."
+      "t": "Jour de départ : partir le dim. coûte en moyenne 1.7 % de moins que la moyenne du mois ; le ven. est le plus cher (2.1 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 28 jours est le moins cher en moyenne (3.4 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 28 jours est le moins cher en moyenne (2.9 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-16) : mars +9.4%, avr. +7.0%, mai +5.5%, juin +1.1%, juil. +3.6%, août +7.0%, oct. +0.8%"
+      "t": "Évolution sur la semaine (vs 2026-12-17) : avr. -1.5%, mai +0.2%, juin +0.2%, juil. +2.6%, août +6.3%, oct. -6.1%"
      },
      {
       "c": "wait",
-      "t": "août : 10 % au-dessus du minimum observé et +7 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "avr. : au-dessus de la moyenne observée, 9 % au-dessus du minimum — mieux vaut attendre."
      },
      {
       "c": "wait",
-      "t": "mars : 23 % au-dessus du minimum observé et +9 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "août : 9 % au-dessus du minimum observé et +6 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
      },
      {
       "c": "wait",
-      "t": "avr. : 17 % au-dessus du minimum observé et +7 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
-     },
-     {
-      "c": "wait",
-      "t": "mai : 13 % au-dessus du minimum observé et +5 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
-     },
-     {
-      "c": "wait",
-      "t": "oct. : au-dessus de la moyenne observée, 5 % au-dessus du minimum — mieux vaut attendre."
+      "t": "mai : au-dessus de la moyenne observée, 7 % au-dessus du minimum — mieux vaut attendre."
      },
      {
       "c": "good",
-      "t": "juin : sous la moyenne observée, 4 % au-dessus du minimum — continuez à surveiller."
+      "t": "oct. : proche du prix le plus bas observé — bon moment pour acheter."
+     },
+     {
+      "c": "good",
+      "t": "juin : sous la moyenne observée, 3 % au-dessus du minimum — continuez à surveiller."
      },
      {
       "c": "wait",
-      "t": "juil. : 5 % au-dessus du minimum observé et +4 % cette semaine — en hausse ; décidez vite pour éviter de payer plus."
+      "t": "juil. : au-dessus de la moyenne observée, 4 % au-dessus du minimum — mieux vaut attendre."
      },
      {
       "c": "info",
