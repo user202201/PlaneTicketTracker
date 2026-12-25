@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-25T18:05:49Z",
+ "updated": "2026-12-25T18:56:56Z",
  "routes": {
   "YUL-PEK": {
-   "days": 51,
-   "latest": "2026-12-24",
+   "days": 52,
+   "latest": "2026-12-25",
    "bullets": {
     "zh": [
      {
       "c": "info",
-      "t": "已收集 51 天的数据（最新：2026-12-24）。"
+      "t": "已收集 52 天的数据（最新：2026-12-25）。"
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：4月 1632, 3月 1702, 5月 1800, 8月 1954, 10月 1964, 6月 2087, 7月 2091 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1629, 3月 1691, 5月 1794, 10月 1931, 8月 1954, 6月 2080, 7月 2086 CAD"
      },
      {
       "c": "good",
@@ -20,15 +20,15 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周三出发平均比当月均价低 1.9%，周四出发最贵（高 1.6%）。"
+      "t": "出发星期：周三出发平均比当月均价低 1.6%，周五出发最贵（高 1.0%）。"
      },
      {
       "c": "info",
-      "t": "停留天数：在 28–32 天中，停留 30 天平均最便宜（比同一出发日的最低价高 3.2%）。"
+      "t": "停留天数：在 28–32 天中，停留 32 天平均最便宜（比同一出发日的最低价高 2.1%）。"
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-17）：3月 -1.7%, 4月 -1.5%, 5月 -0.0%, 6月 -8.1%, 7月 -10.3%, 8月 -2.8%, 10月 -7.6%"
+      "t": "近一周变化（对比 2026-12-18）：3月 -2.6%, 4月 -1.7%, 5月 -0.4%, 6月 -8.0%, 7月 -10.4%, 8月 -3.1%, 10月 -9.2%"
      },
      {
       "c": "good",
@@ -44,11 +44,11 @@
      },
      {
       "c": "good",
-      "t": "8月：接近已观察到的最低价，价格合适可考虑入手。"
+      "t": "10月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "good",
-      "t": "10月：接近已观察到的最低价，价格合适可考虑入手。"
+      "t": "8月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "good",
@@ -60,7 +60,7 @@
      },
      {
       "c": "info",
-      "t": "买票星期：周六查到的价格平均比前后一周均价低 0.4%，周一最高（高 0.4%）。差异在 1–2% 以内时没有实际意义。"
+      "t": "买票星期：周六查到的价格平均比前后一周均价低 0.4%，周二最高（高 0.5%）。差异在 1–2% 以内时没有实际意义。"
      },
      {
       "c": "info",
@@ -70,11 +70,11 @@
     "en": [
      {
       "c": "info",
-      "t": "Collected 51 days of data (latest: 2026-12-24)."
+      "t": "Collected 52 days of data (latest: 2026-12-25)."
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Apr 1632, Mar 1702, May 1800, Aug 1954, Oct 1964, Jun 2087, Jul 2091 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1629, Mar 1691, May 1794, Oct 1931, Aug 1954, Jun 2080, Jul 2086 CAD"
      },
      {
       "c": "good",
@@ -82,15 +82,15 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Wed is on average 1.9% below the monthly average; Thu is the most expensive (1.6% above)."
+      "t": "Departure weekday: leaving on Wed is on average 1.6% below the monthly average; Fri is the most expensive (1.0% above)."
      },
      {
       "c": "info",
-      "t": "Trip length: within 28–32 days, 30 days is cheapest on average (3.2% above the cheapest for the same departure date)."
+      "t": "Trip length: within 28–32 days, 32 days is cheapest on average (2.1% above the cheapest for the same departure date)."
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-17): Mar -1.7%, Apr -1.5%, May -0.0%, Jun -8.1%, Jul -10.3%, Aug -2.8%, Oct -7.6%"
+      "t": "Change over the past week (vs 2026-12-18): Mar -2.6%, Apr -1.7%, May -0.4%, Jun -8.0%, Jul -10.4%, Aug -3.1%, Oct -9.2%"
      },
      {
       "c": "good",
@@ -106,11 +106,11 @@
      },
      {
       "c": "good",
-      "t": "Aug: close to the lowest price seen so far — a reasonable time to buy."
+      "t": "Oct: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "good",
-      "t": "Oct: close to the lowest price seen so far — a reasonable time to buy."
+      "t": "Aug: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "good",
@@ -122,7 +122,7 @@
      },
      {
       "c": "info",
-      "t": "Best day to buy: prices seen on Sat are on average 0.4% below the surrounding week; Mon is the highest (0.4% above). Differences within 1–2% are not meaningful."
+      "t": "Best day to buy: prices seen on Sat are on average 0.4% below the surrounding week; Tue is the highest (0.5% above). Differences within 1–2% are not meaningful."
      },
      {
       "c": "info",
@@ -132,11 +132,11 @@
     "fr": [
      {
       "c": "info",
-      "t": "51 jours de données collectés (dernier : 2026-12-24)."
+      "t": "52 jours de données collectés (dernier : 2026-12-25)."
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1632, mars 1702, mai 1800, août 1954, oct. 1964, juin 2087, juil. 2091 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1629, mars 1691, mai 1794, oct. 1931, août 1954, juin 2080, juil. 2086 CAD"
      },
      {
       "c": "good",
@@ -144,15 +144,15 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le mer. coûte en moyenne 1.9 % de moins que la moyenne du mois ; le jeu. est le plus cher (1.6 % au-dessus)."
+      "t": "Jour de départ : partir le mer. coûte en moyenne 1.6 % de moins que la moyenne du mois ; le ven. est le plus cher (1.0 % au-dessus)."
      },
      {
       "c": "info",
-      "t": "Durée du séjour : entre 28 et 32 jours, 30 jours est le moins cher en moyenne (3.2 % au-dessus du minimum pour le même départ)."
+      "t": "Durée du séjour : entre 28 et 32 jours, 32 jours est le moins cher en moyenne (2.1 % au-dessus du minimum pour le même départ)."
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-17) : mars -1.7%, avr. -1.5%, mai -0.0%, juin -8.1%, juil. -10.3%, août -2.8%, oct. -7.6%"
+      "t": "Évolution sur la semaine (vs 2026-12-18) : mars -2.6%, avr. -1.7%, mai -0.4%, juin -8.0%, juil. -10.4%, août -3.1%, oct. -9.2%"
      },
      {
       "c": "good",
@@ -168,11 +168,11 @@
      },
      {
       "c": "good",
-      "t": "août : proche du prix le plus bas observé — bon moment pour acheter."
+      "t": "oct. : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "good",
-      "t": "oct. : proche du prix le plus bas observé — bon moment pour acheter."
+      "t": "août : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "good",
@@ -184,7 +184,7 @@
      },
      {
       "c": "info",
-      "t": "Meilleur jour pour acheter : les prix du sam. sont en moyenne 0.4 % sous la semaine environnante ; le lun. est le plus élevé (0.4 % au-dessus). Un écart de 1 à 2 % n'est pas significatif."
+      "t": "Meilleur jour pour acheter : les prix du sam. sont en moyenne 0.4 % sous la semaine environnante ; le mar. est le plus élevé (0.5 % au-dessus). Un écart de 1 à 2 % n'est pas significatif."
      },
      {
       "c": "info",
