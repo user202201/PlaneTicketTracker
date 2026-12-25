@@ -1,19 +1,17 @@
 {
- "updated": "2026-12-25T03:39:33Z",
- "ok": 1161,
- "failed": 0,
+ "updated": "2026-12-25T04:38:00Z",
+ "ok": 784,
+ "failed": 7,
  "errors": [
-  "YUL-PEK matrix 2027-10-09->2027-11-20: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-05->2027-08-16: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-07-17->2027-08-28: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-05-03->2027-06-14: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-05-12->2027-06-23: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-05-19->2027-06-30: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-05-05->2027-06-16: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-05-08->2027-06-19: RuntimeError: no result after 2 attempts (empty/error response)",
-  "YUL-PEK matrix 2027-05-28->2027-07-09: RuntimeError: throttled by Google; run stopped",
-  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
+  "YUL-PVG 2027-04-07: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-PVG 2027-04-15: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-PVG 2027-03-11: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-PVG 2027-04-11: RuntimeError: no result after 2 attempts (empty/error response)",
+  "YUL-PVG 2027-03-07: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-PVG 2027-08-03: RuntimeError: no result after 2 attempts (SearchHTTPError: Google Flights returned an error response (HTTP 429). The request may be ma",
+  "YUL-PVG 2027-04-03: RuntimeError: throttled by Google; run stopped",
   "YUL-PVG: time budget reached",
+  "YUL-PEK matrix: stopped for this run (request quota / time budget / throttling); the next run resumes",
   "YUL-CGO: time budget reached"
  ]
 }
