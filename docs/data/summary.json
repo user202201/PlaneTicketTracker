@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:44:22Z",
+ "updated": "2026-12-27T06:37:03Z",
  "routes": {
   "YUL-PEK": {
    "days": 54,
@@ -12,7 +12,7 @@
      },
      {
       "c": "info",
-      "t": "各月当前平均最低价（低→高）：3月 1706, 5月 1796, 10月 1913, 8月 1954, 6月 2080, 7月 2086 CAD"
+      "t": "各月当前平均最低价（低→高）：4月 1629, 3月 1706, 5月 1796, 10月 1913, 8月 1954, 6月 2080, 7月 2086 CAD"
      },
      {
       "c": "good",
@@ -20,7 +20,7 @@
      },
      {
       "c": "info",
-      "t": "出发星期：周三出发平均比当月均价低 2.1%，周六出发最贵（高 1.8%）。"
+      "t": "出发星期：周三出发平均比当月均价低 1.9%，周六出发最贵（高 1.6%）。"
      },
      {
       "c": "info",
@@ -28,7 +28,11 @@
      },
      {
       "c": "info",
-      "t": "近一周变化（对比 2026-12-20）：3月 -1.7%, 5月 -0.3%, 6月 -7.1%, 7月 -10.6%, 8月 -3.1%, 10月 -10.0%"
+      "t": "近一周变化（对比 2026-12-20）：3月 -1.7%, 4月 -1.7%, 5月 -0.3%, 6月 -7.1%, 7月 -10.6%, 8月 -3.1%, 10月 -10.0%"
+     },
+     {
+      "c": "good",
+      "t": "4月：接近已观察到的最低价，价格合适可考虑入手。"
      },
      {
       "c": "good",
@@ -70,7 +74,7 @@
      },
      {
       "c": "info",
-      "t": "Current average lowest price by month (low→high): Mar 1706, May 1796, Oct 1913, Aug 1954, Jun 2080, Jul 2086 CAD"
+      "t": "Current average lowest price by month (low→high): Apr 1629, Mar 1706, May 1796, Oct 1913, Aug 1954, Jun 2080, Jul 2086 CAD"
      },
      {
       "c": "good",
@@ -78,7 +82,7 @@
      },
      {
       "c": "info",
-      "t": "Departure weekday: leaving on Wed is on average 2.1% below the monthly average; Sat is the most expensive (1.8% above)."
+      "t": "Departure weekday: leaving on Wed is on average 1.9% below the monthly average; Sat is the most expensive (1.6% above)."
      },
      {
       "c": "info",
@@ -86,7 +90,11 @@
      },
      {
       "c": "info",
-      "t": "Change over the past week (vs 2026-12-20): Mar -1.7%, May -0.3%, Jun -7.1%, Jul -10.6%, Aug -3.1%, Oct -10.0%"
+      "t": "Change over the past week (vs 2026-12-20): Mar -1.7%, Apr -1.7%, May -0.3%, Jun -7.1%, Jul -10.6%, Aug -3.1%, Oct -10.0%"
+     },
+     {
+      "c": "good",
+      "t": "Apr: close to the lowest price seen so far — a reasonable time to buy."
      },
      {
       "c": "good",
@@ -128,7 +136,7 @@
      },
      {
       "c": "info",
-      "t": "Prix minimum moyen actuel par mois (bas→haut) : mars 1706, mai 1796, oct. 1913, août 1954, juin 2080, juil. 2086 CAD"
+      "t": "Prix minimum moyen actuel par mois (bas→haut) : avr. 1629, mars 1706, mai 1796, oct. 1913, août 1954, juin 2080, juil. 2086 CAD"
      },
      {
       "c": "good",
@@ -136,7 +144,7 @@
      },
      {
       "c": "info",
-      "t": "Jour de départ : partir le mer. coûte en moyenne 2.1 % de moins que la moyenne du mois ; le sam. est le plus cher (1.8 % au-dessus)."
+      "t": "Jour de départ : partir le mer. coûte en moyenne 1.9 % de moins que la moyenne du mois ; le sam. est le plus cher (1.6 % au-dessus)."
      },
      {
       "c": "info",
@@ -144,7 +152,11 @@
      },
      {
       "c": "info",
-      "t": "Évolution sur la semaine (vs 2026-12-20) : mars -1.7%, mai -0.3%, juin -7.1%, juil. -10.6%, août -3.1%, oct. -10.0%"
+      "t": "Évolution sur la semaine (vs 2026-12-20) : mars -1.7%, avr. -1.7%, mai -0.3%, juin -7.1%, juil. -10.6%, août -3.1%, oct. -10.0%"
+     },
+     {
+      "c": "good",
+      "t": "avr. : proche du prix le plus bas observé — bon moment pour acheter."
      },
      {
       "c": "good",
